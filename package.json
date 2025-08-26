@@ -1,0 +1,27 @@
+{
+  "name": "discord-story-bot",
+  "version": "1.0.0",
+  "description": "A Discord bot for uploading stories to selectable channels",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "deploy": "node deploy-commands.js"
+  },
+  "keywords": [
+    "discord",
+    "bot",
+    "stories",
+    "channel"
+  ],
+  "author": "Discord Story Bot",
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "mammoth": "^1.6.0",
+    "pdf-parse": "^1.1.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
